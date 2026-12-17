@@ -31,3 +31,4 @@ Rotation: Attack → Chain Attack → E (Stun saat Daze penuh)
 - [ ] Pastikan Daze penuh sebelum memakai E untuk Stun
 - [ ] Prioritaskan Daze > CRIT Rate/DMG > ATK% > Energy Regen
 - [ ] Jangan gunakan Stun di awal musim tanpa buildup Daze
+
