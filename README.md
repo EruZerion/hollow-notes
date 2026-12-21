@@ -20,6 +20,12 @@ Catatan main ZZZ: agent favorit, set disc, stat yang dikejar, dan kombinasi tim 
 > Repo ini berisi **dokumentasi, ide, dan spesifikasi**. Implementasi kode menyusul
 > (lihat roadmap) - jadi jangan berharap bisa langsung dijalankan.
 
+## 📸 Preview
+
+![Preview Hollow Notes](docs/preview-hollow-notes.png)
+
+Ringkasan visual dari README.
+
 ## Rencana Fitur
 
 - Profil agent: W-Engine, disc set, substat prioritas
