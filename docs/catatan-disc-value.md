@@ -57,6 +57,8 @@ console.log(nilaiEfektif(disc[0].substat)); // 12
 console.log(bandingkan(disc).map(d => d.nama));
 ```
 
+> Catatan: saat di-`require`, file ini juga menjalankan loop contoh di bagian bawah dan mencetak tiga baris `Disc ... nilai = ...`. Itu tidak memengaruhi fungsi yang dipanggil, tetapi perlu diketahui bila output program diparse.
+
 ## Menambah Substat Baru
 
 1. Buka `scripts/disc_value.js`.
