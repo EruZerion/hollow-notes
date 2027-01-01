@@ -36,6 +36,7 @@ function hitung(input) {
 }
 
 function urutkan(daftar) {
+  // comparator harus mengembalikan angka; jangan sampai NaN
   return [...daftar].sort((a, b) => hitung(b) - hitung(a));
 }
 
@@ -51,11 +52,12 @@ module.exports = { hitung, urutkan };
 ## Kebiasaan yang perlu dijaga
 
 - **Fungsi tanpa efek samping.** Cetak hasil hanya di bagian contoh di bawah file, bukan di dalam fungsi yang diekspor.
+- **Comparator harus mengembalikan angka.** Bila `hitung()` mengembalikan objek, `hitung(b) - hitung(a)` menjadi `NaN` dan urutan daftar tidak berubah sama sekali.
 - **Salin daftar sebelum mengurutkan.** `[...daftar].sort(...)` tidak mengubah array pemanggil; `daftar.sort(...)` mengubahnya.
 - **Nilai yang tidak dikenal tidak boleh membuat skrip crash.** `disc_value.js` memakai `SUBSTAT_BOBOT[nama] ?? 0`, sehingga substat asing dihitung nol.
 - **Kunci data huruf kecil dengan `_`.** Lihat [catatan disc value](catatan-disc-value.md) untuk daftar bobot yang sudah ada.
 
-`module.exports` di akhir file berarti meng-`require` skrip juga menjalankan loop contoh dan mencetak ke konsol. Bila skrip baru cukup rumit, bungkus loop contoh dengan pemeriksaan berikut:
+`module.exports` di akhir file berarti meng-`require` skrip juga menjalankan loop contoh dan mencetak ke konsol. Bila skrip baru cukup rumit, bungkus loop contoh dengan pemeriksaan berikut - penjaga ini membuat loop hanya berjalan saat file dieksekusi langsung (`node scripts/<nama>.js`), bukan saat diimpor:
 
 ```js
 if (require.main === module) {
